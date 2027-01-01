@@ -43,22 +43,3 @@ if(motion && matchMedia('(pointer:fine)').matches){
   })
  })
 }
-
-async function visits(){
- const key='sqm-visit-time'
- const now=Date.now()
- let fresh=true
- try {fresh=now-Number(localStorage.getItem(key))>=1800000} catch {}
- const out=$('.visits output')
- try{
-  const result=await fetch('/api/visits',{method:fresh?'POST':'GET',cache:'no-store',signal:AbortSignal.timeout(10000)})
-  if(!result.ok)throw Error()
-  const {count}=await result.json()
-  if(!Number.isSafeInteger(count))throw Error()
-  out.textContent=new Intl.NumberFormat('ru-RU',{notation:count>=10000?'compact':'standard'}).format(count)
-  out.parentNode.title='Визиты: '+count
-  try {localStorage.setItem(key,String(now))} catch {}
- }catch{out.textContent='—';out.parentNode.title='Счётчик временно недоступен'}
-}
-if(document.visibilityState==='visible')visits()
-else document.addEventListener('visibilitychange',()=>{if(!document.hidden)visits()},{once:true})
