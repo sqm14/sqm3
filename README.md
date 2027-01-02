@@ -1,5 +1,7 @@
 <div align="center">
 
+<a href="https://sqm14.vercel.app"><img src="./assets/rei-cover.webp" alt="Rei Ayanami — monochrome cover" width="100%"></a>
+
 # sqm14
 
 **Rust · JavaScript · Go · Linux**
@@ -7,8 +9,6 @@
 🇸🇪 Uppsala, Sweden
 
 [**Website**](https://sqm14.vercel.app) &nbsp;·&nbsp; [**GitHub Pages**](https://sqm14.github.io/sqm14/)
-
-<br/>
 
 <img alt="Rust" src="https://img.shields.io/badge/Rust-383d46?style=flat-square&logo=rust&logoColor=white"/>
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-383d46?style=flat-square&logo=javascript&logoColor=white"/>
