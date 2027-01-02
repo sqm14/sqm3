@@ -1,12 +1,27 @@
-# SqM14
+<div align="center">
 
-Личный сайт SqM14: https://sqm14.vercel.app
+# sqm14
 
-- `public/` — статические файлы действующей версии сайта.
-- `api/visits.js` — API счётчика посещений (Vercel Blob).
+**Rust · JavaScript · Go · Linux**
 
-Для запуска на Vercel установите зависимости (`npm install`) и подключите приватное хранилище Vercel Blob через настройки проекта. Секреты и содержимое хранилища не входят в репозиторий.
+🇸🇪 Uppsala, Sweden
 
-Локальный запуск: `npx vercel dev`.
+[**Website**](https://sqm14.vercel.app) &nbsp;·&nbsp; [**GitHub Pages**](https://sqm14.github.io/sqm14/)
 
-GitHub Pages: https://sqm14.github.io/sqm14/
+<br/>
+
+<img alt="Rust" src="https://img.shields.io/badge/Rust-383d46?style=flat-square&logo=rust&logoColor=white"/>
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-383d46?style=flat-square&logo=javascript&logoColor=white"/>
+<img alt="Go" src="https://img.shields.io/badge/Go-383d46?style=flat-square&logo=go&logoColor=white"/>
+<img alt="Linux" src="https://img.shields.io/badge/Linux-383d46?style=flat-square&logo=linux&logoColor=white"/>
+<img alt="Docker" src="https://img.shields.io/badge/Docker-383d46?style=flat-square&logo=docker&logoColor=white"/>
+
+</div>
+
+---
+
+<div align="center">
+
+[Website source & setup](./docs/website.md)
+
+</div>
